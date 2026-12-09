@@ -1,0 +1,30 @@
+# https://taskfile.dev : `task` lists the tasks, `task ci` = what the CI runs.
+version: '3'
+
+tasks:
+  default:
+    cmds: [task --list]
+    silent: true
+
+  validate:
+    desc: mod_info consistency (uid, version, author) of every mod
+    cmds: [tools/validate.sh]
+
+  lua50:
+    desc: load every Lua file under Lua 5.0 (the game's version)
+    cmds: [tools/check_lua50.sh]
+
+  package:
+    desc: one SNAPSHOT zip per mod in dist/ (PKG_SHA overrides the short SHA)
+    cmds: [tools/package.sh]
+
+  release:
+    desc: one release zip per mod in dist/ (no SNAPSHOT suffix)
+    cmds: [tools/package.sh release]
+
+  ci:
+    desc: validate + Lua 5.0 load + package
+    cmds:
+      - task: validate
+      - task: lua50
+      - task: package
