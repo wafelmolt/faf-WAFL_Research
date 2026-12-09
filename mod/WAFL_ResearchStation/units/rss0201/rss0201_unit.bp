@@ -1,0 +1,22 @@
+UnitBlueprint {
+    Description = 'Station de recherche T2',
+    ResearchStation = { Tier = 2, Faction = 'SERAPHIM', Source = 'xsb1104', EnergyShare = 1.000000, Scale = 1.0, EnergyMult = 3, RpMult = 2 },
+    Categories = {
+        'SELECTABLE', 'SERAPHIM', 'STRUCTURE', 'ECONOMIC', 'TECH2', 'VISIBLETORECON', 'RECLAIMABLE', 'SORTECONOMY', 'DRAGBUILD', 'RESEARCHSTATION', 'BUILTBYTIER2ENGINEER', 'BUILTBYTIER3ENGINEER', 'BUILTBYTIER2COMMANDER', 'BUILTBYTIER3COMMANDER',
+    },
+    Defense = { MaxHealth = 1500, Health = 1500, ArmorType = 'Structure' },
+    Economy = {
+        BuildCostMass = 1200,
+        BuildCostEnergy = 12000,
+        BuildTime = 1500,
+        RebuildBonusIds = { 'rss0201' },
+    },
+    General = {
+        FactionName = 'Seraphim',
+        UnitName = 'Station de recherche T2',
+        TechLevel = 'RULEUTL_Advanced',
+        UpgradesFrom = 'rss0101',
+        UpgradesFromBase = 'rss0101',
+    },
+    Interface = { HelpText = 'Station de recherche T2 : brule le surplus d\'energie (stock au-dessus du seuil du lobby) pour produire des points de recherche. Ne produit pas de masse.' },
+}
