@@ -1,0 +1,22 @@
+UnitBlueprint {
+    Description = 'Station de recherche T3',
+    ResearchStation = { Tier = 3, Faction = 'CYBRAN', Source = 'urb1303', EnergyShare = 1.000000, Scale = 1.0, EnergyMult = 3, RpMult = 2 },
+    Categories = {
+        'SELECTABLE', 'CYBRAN', 'STRUCTURE', 'ECONOMIC', 'TECH3', 'VISIBLETORECON', 'RECLAIMABLE', 'SORTECONOMY', 'DRAGBUILD', 'RESEARCHSTATION', 'BUILTBYTIER3ENGINEER', 'BUILTBYTIER3COMMANDER',
+    },
+    Defense = { MaxHealth = 3500, Health = 3500, ArmorType = 'Structure' },
+    Economy = {
+        BuildCostMass = 4000,
+        BuildCostEnergy = 60000,
+        BuildTime = 4000,
+        RebuildBonusIds = { 'rsr0301' },
+    },
+    General = {
+        FactionName = 'Cybran',
+        UnitName = 'Station de recherche T3',
+        TechLevel = 'RULEUTL_Secret',
+        UpgradesFrom = 'none',
+        UpgradesFromBase = 'none',
+    },
+    Interface = { HelpText = 'Station de recherche T3 : brule le surplus d\'energie (stock au-dessus du seuil du lobby) pour produire des points de recherche. Ne produit pas de masse.' },
+}
