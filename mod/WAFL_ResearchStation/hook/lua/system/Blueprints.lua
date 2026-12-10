@@ -42,7 +42,7 @@ do
     local FALLBACK = { [2] = { e = 150, m = 1 }, [3] = { e = 3500, m = 12 } }
 
     ----------------------------------------------------------------------
-    -- v7 : modele 3D d'une structure CIVILE (retour Wafèlmolt : le modele
+    -- v7 : modele 3D d'une structure CIVILE (retour de Wafèlmolt : le modele
     -- du fabricateur ne distingue pas la station). Choix par faction :
     --   1) FIXED[faction] si renseigne (a modifier ici pour choisir a la main)
     --   2) sinon le 1er batiment civil dont le nom contient un mot de WORDS
