@@ -42,7 +42,7 @@ do
     local FALLBACK = { [2] = { e = 150, m = 1 }, [3] = { e = 3500, m = 12 } }
 
     ----------------------------------------------------------------------
-    -- v7 : modele 3D d'une structure CIVILE (retour de Thibaud : le modele
+    -- v7 : modele 3D d'une structure CIVILE (retour de Wafèlmolt : le modele
     -- du fabricateur ne distingue pas la station). Choix par faction :
     --   1) FIXED[faction] si renseigne (a modifier ici pour choisir a la main)
     --   2) sinon le 1er batiment civil dont le nom contient un mot de WORDS
@@ -51,7 +51,7 @@ do
     -- Le modele est mis a l'echelle de l'empreinte de la station ; les champs
     -- de pose manquants (fantome de placement...) viennent du fabricateur.
     ----------------------------------------------------------------------
-    -- v8 : choix fixes d'apres les fiches civiles envoyees par Thibaud (units.scd)
+    -- v8 : choix fixes d'apres les fiches civiles envoyees par Wafèlmolt (units.scd)
     local FIXED = { UEF = 'uec1201', AEON = 'uac1201', CYBRAN = 'urc1201',   -- « Science Lab » 3x3
                     SERAPHIM = 'xsc2201' }  -- v17 : « Rift Support Structures », civil, textures + shader Seraphim complets, libre (planche du 01/12 ; xsc1301 pris par DL, xsc1501 par les relais, xsc1201/1401 non textures)
     local MODEL_BOOST = 1.15   -- v9 : le modele deborde un peu de sa case, comme les batiments FAF
@@ -192,7 +192,7 @@ do
                     -- taille cible = empreinte de la station (celle du fabricateur)
                     -- v9 : taille cible = emprise reelle sur la grille (zone au sol
                     -- / Skirt), et non l'empreinte, plus un leger grossissement :
-                    -- le modele paraissait trop petit pour sa case (retour Thibaud)
+                    -- le modele paraissait trop petit pour sa case (retour Wafèlmolt)
                     local fp, ph = bp.Footprint or {}, bp.Physics or {}
                     local size = math.max(fp.SizeX or bp.SizeX or 2, fp.SizeZ or bp.SizeZ or 2,
                                           ph.SkirtSizeX or 0, ph.SkirtSizeZ or 0)
