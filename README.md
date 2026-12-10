@@ -26,3 +26,6 @@ The full pack is built nightly by faf-WAFL_Pack from the latest `release/*` bran
 
 ## License
 MIT, see `LICENSE`. Copyright (c) 2026 Wafèlmolt.
+
+## Credits
+- **Dark Legacy** and **Research Mode**: by lllDarkSidelll (DarkSide), original author; used with their permission, with attribution.
