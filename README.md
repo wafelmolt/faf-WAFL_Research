@@ -12,7 +12,7 @@ Forged Alliance Forever mod(s) by Wafèlmolt.
 The two mods are loosely coupled through one shared contract, the global flag `RPP_PaysStations`: Pacing sets it (`hook/mods/researchmode/modules/sim/control.lua`) and pays the stations' RP; Station reads it (`lua/StationManager.lua`) and, when set, leaves the payment to Pacing, otherwise pays itself. Keeping both in one repository means the contract and its two sides change in the same PR, while each mod keeps its own version, package and release. Neither mod hard-depends on the other: Station loads without Pacing (RP rhythm then less consistent), Pacing without Station.
 
 ## Dependency on ResearchMode
-Both depend on ResearchMode (DarkSide), but `requires` in `mod_info.lua` stays empty: RM's uid changes with every version, so a pinned uid would break the mods at each RM update. The dependency is expressed through load order (`after`/`before`) only.
+Both depend on ResearchMode (DarkSide), but `requires` in `mod_info.lua` stays empty: RM's uid changes with every version, so a pinned uid would break the mods at each RM update. The dependency is expressed through load order (`after`/`before`) only. Each mod checks at session start that Research Mode is active (`lua/RMCheck.lua`, via `__active_mods`) and warns in the log and on screen when it is missing.
 
 Tasks (see `Taskfile.yml`): `task ci` = mod_info validation + load of every Lua file under Lua 5.0 (the game's version) + packaging.
 
